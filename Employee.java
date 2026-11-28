@@ -39,4 +39,8 @@ public class Employee {
         return salary * 12;
     }
 
+    public void displayEmployeeDetails(){
+        
+    }
+
 }

@@ -1,12 +1,10 @@
 public class Student {
     private int roll;
     private String name;
-    private double marks;
 
-    public Student(int roll, String name, double marks) {
+    public Student(int roll, String name) {
         this.roll = roll;
         this.name = name;
-        this.marks = marks;
     }
 
     public int getRoll() {
@@ -17,9 +15,7 @@ public class Student {
         return name;
     }
      
-    public double getMarks() {
-        return marks;
-    }
+   
 
     public void setRoll(int roll) {
         this.roll = roll;
@@ -29,8 +25,5 @@ public class Student {
         this.name = name;
     }
 
-    public void setMarks(double marks) {
-        this.marks = marks;
-    }
-    
+   
 }

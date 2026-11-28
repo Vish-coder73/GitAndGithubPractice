@@ -2,7 +2,6 @@ public class Employee {
     private long id;
     private String name;
     private double salary;
-//Tracking git changes
     public Employee(long id, String name, double salary) {
         this.id = id;
         this.name = name;
@@ -31,6 +30,10 @@ public class Employee {
 
     public void setSalary(double salary) {
         this.salary = salary;
+    }
+
+    public double calculateAnnualSalary() {
+        return salary * 12;
     }
 
 }

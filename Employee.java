@@ -4,6 +4,7 @@ public class Employee {
     private double salary;
 
     //Main Branch Update
+    //Feature salary update
     public Employee(long id, String name, double salary) {
         this.id = id;
         this.name = name;

@@ -3,6 +3,7 @@ public class Employee {
     private String name;
     private double salary;
 
+    //Main Branch Update
     //Feature salary update
     public Employee(long id, String name, double salary) {
         this.id = id;
@@ -36,6 +37,10 @@ public class Employee {
 
     public double calculateAnnualSalary() {
         return salary * 12;
+    }
+
+    public void displayEmployeeDetails(){
+        int months = 12;
     }
 
 }

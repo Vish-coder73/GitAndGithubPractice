@@ -1,15 +1,15 @@
 public class Employee {
-    private int id;
+    private long id;
     private String name;
     private double salary;
 
-    public Employee(int id, String name, double salary) {
+    public Employee(long id, String name, double salary) {
         this.id = id;
         this.name = name;
         this.salary = salary;
     }
 
-    public int getId() {
+    public long getId() {
         return id;
     }
 
@@ -21,7 +21,7 @@ public class Employee {
         return salary;
     }
 
-    public void setId(int id) {
+    public void setId(long id) {
         this.id = id;
     }
 
